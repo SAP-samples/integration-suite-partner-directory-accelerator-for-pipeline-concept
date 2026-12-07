@@ -269,7 +269,7 @@ public final class SharedData {
     };
 
     public static final String LABEL_STRING_PARAMETER_INBOUND_CONVERSION_ENDPOINT_TOOLTIP = "ProcessDirect endpoint of inbound conversion integration flow, if required";
-    public static final String LABEL_STRING_PARAMETER_MAX_JMS_RETRIES_TOOLTIP = "Maximum number of retries";
+    public static final String LABEL_STRING_PARAMETER_MAX_JMS_RETRIES_TOOLTIP = "Maximum number of retries from the JMS outbound queue. Default number is 5.";
     public static final String LABEL_STRING_PARAMETER_REUSE_XRD_ENDPOINT_TOOLTIP = "ProcessDirect endpoint of extended receiver determination integration flow, if required";
     public static final String LABEL_STRING_PARAMETER_RECEIVER_NOT_DETERMINED_TYPE_TOOLTIP = "Behavior if receiver can't be determined";
     public static final String LABEL_STRING_PARAMETER_RECEIVER_NOT_DETERMINED_DEFAULT_TOOLTIP = "Default receiver system name";
@@ -284,7 +284,7 @@ public final class SharedData {
     public static final String LABEL_STRING_PARAMETER_PASS_MESSAGE_ID_FROM_E2E_TOOLTIP = "Only relevant for XI to XI scenarios. Set to true if the XI message ID from sender should be passed to the XI receiver.";
     public static final String LABEL_STRING_PARAMETER_RETRY_DATA_STORE_TOOLTIP = "Defines the name of the Data Store where the erroneous message should be stored in case of exceeding maximum number of retry attempts at JMS layer.";
     public static final String LABEL_STRING_PARAMETER_RESTART_MODE_TOOLTIP = "Can be set to either DS (Data Store) or JMS (JMS queue) to define how the messages should be restarted. Default option is DS if not set.";
-    public static final String LABEL_STRING_PARAMETER_MAX_DATA_STORE_RETRIES_TOOLTIP = "Defines the number of retries after a restart of a message. If the limit is reached, the messaged is moved into the \"_NoRetry\" Data Store. Default number is 5.";
+    public static final String LABEL_STRING_PARAMETER_MAX_DATA_STORE_RETRIES_TOOLTIP = "Defines the number of retries after a restart of a message. If the limit is reached, the messaged is moved into the \"_NoRetry\" Data Store. Default number is 3.";
     public static final String LABEL_STRING_PARAMETER_IN_ORDER_ROUTE_OPTION_TOOLTIP = "Possible values: ExclusiveQueue|ProcessDirect:UseSenderContextAsQueue|<exclusive queue name>|<ProcessDirect end point>";
 
     public static final String LINK_DOCUMENTATION_STRING_PARAMETERS = "https://help.sap.com/docs/migration-guide-po/migration-guide-for-sap-process-orchestration/message-processing-behavior";
