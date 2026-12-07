@@ -14,6 +14,9 @@ src/test/
 *.iml
 *.ipr
 
+### VS Code ###
+.vscode/*
+
 ### Eclipse ###
 .apt_generated
 .classpath
@@ -33,8 +36,7 @@ build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 
-### VS Code ###
-.vscode/
-
 ### Mac OS ###
 .DS_Store
+
+AGENTS.md
